@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -19,6 +18,16 @@
         <div class="section-title">
             <h2>Top 10 Songs</h2>
             <button id="refreshBtn">Actualiser</button>
+        </div>
+
+        <div class="provider-selection">
+            <label for="providerSelect">Choisir un fournisseur :</label>
+
+            <select id="providerSelect">
+                <option value="top10">Apple Music - Simulation</option>
+                <option value="apple-rss">Apple Music - Apple RSS (Données réelles)</option>
+                <option value="deezer">Deezer - Bientôt disponible</option>
+            </select>
         </div>
 
         <p id="status">Chargement des musiques...</p>
