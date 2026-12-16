@@ -1,0 +1,24 @@
+
+services:
+
+  apple-provider:
+    build: ./apple-music-provider
+    container_name: apple-provider
+    ports:
+      - "3000:3000"
+    networks:
+      - music-network
+
+  frontend:
+    build: ./frontend
+    container_name: music-frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - apple-provider
+    networks:
+      - music-network
+
+networks:
+  music-network:
+    driver: bridge
